@@ -18,9 +18,27 @@ to add a new image for a new powerup
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/34a40a11-b40d-4aaf-ba8d-381b588fdd49)
 add an image corresponding to the powerup number, so you will have to create a new variable
 
-public Sprite PowerUp4;        // this is an example
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine.UI;
+using UnityEngine;
 
-public void UpdateUI()
+public class PowerupTypeUI : MonoBehaviour
+{
+    //public Image explosion;
+    public Sprite DefaultState;
+    public Sprite PowerUp1;
+    public Sprite PowerUp2;
+    public Sprite PowerUp3;
+    public Sprite PowerUp4; // added extra powerup here
+    // Start is called before the first frame update
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    public void UpdateUI()
     {
         if (FindObjectOfType<GameManager>().PowerUpType == 0){
 
@@ -40,10 +58,11 @@ public void UpdateUI()
         {
             GetComponent<Image>().sprite = PowerUp3;
         }
-        if (FindObjectOfType<GameManager>().PowerUpType == 4)   // then add the 4th powerup here
+        if (FindObjectOfType<GameManager>().PowerUpType == 4)      // added extra powerup here
         {
-            GetComponent<Image>().sprite = PowerUp4;          // and get the sprite here
+            GetComponent<Image>().sprite = PowerUp4;               // added extra powerup here
         }
+        
         
     }
 }
