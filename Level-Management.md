@@ -4,7 +4,7 @@ Levels will be divided into multiple sections.
 
 The level selections looks like this for now:
 
-----Basic levels---
+Basic levels
 level 1
 level 2
 level 3
