@@ -20,7 +20,6 @@ HOW TO ADD A NEW POWERUP
 In this example we will be adding a 4th powerup
 
 to add a new image for a new powerup
-![image](https://github.com/pie212/CubeRunner/assets/56770035/34a40a11-b40d-4aaf-ba8d-381b588fdd49)
 add an image corresponding to the powerup number, so you will have to create a new variable
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/34a40a11-b40d-4aaf-ba8d-381b588fdd49)
 ```
