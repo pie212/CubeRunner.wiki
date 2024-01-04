@@ -35,3 +35,7 @@ Welcome to the CubeRunner wiki!
 -Collider
 -TAG: Obstacle
 -Obstacles script
+
+In the Obstacles script, there is a variable called IsForEffect:
+If true -> Obstacle does not take effect from powerups or abilities
+If false ->  Obstacle does take effect from powerups or abilities
