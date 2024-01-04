@@ -15,6 +15,11 @@ in PowerUp.cs    --> updates the ui when getting an item
 in PLayerMovement.cs       --> updates the ui after using item 
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/5b814b56-0d89-4a6a-a850-ebbfd4b78ca3)
 
+POWER UP TYPES:
+
+1 = EXPLOSION
+2 = EXTRA LIFE
+3 = MONEY
 HOW TO ADD A NEW POWERUP
 
 In this example we will be adding a 4th powerup
