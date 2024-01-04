@@ -13,6 +13,9 @@ in PowerUp.cs    --> updates the ui when getting an item
 in PLayerMovement.cs       --> updates the ui after using item 
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/5b814b56-0d89-4a6a-a850-ebbfd4b78ca3)
 
+Tutorial on how to do it....
+
+In this example we will be adding a 4th powerup
 
 to add a new image for a new powerup
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/34a40a11-b40d-4aaf-ba8d-381b588fdd49)
@@ -69,3 +72,66 @@ public class PowerupTypeUI : MonoBehaviour
 ```
 Finally then attach the sprite in the inspector
 
+
+Then in PowerUp.cs
+1. Change the PowerUpChoose to Random.Range(1, maximum powerups +1) so if we have 4 powerups we would do Random.Range(1,5)
+```
+void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "Player")
+        {
+            PowerUpChoose = Random.Range(1,5); //Random.Range(1, 2);
+            Debug.Log(PowerUpChoose);
+             
+            if (PowerUpChoose == 1){           // explosion boom
+                
+                FindObjectOfType<GameManager>().PowerUpType = 1;
+            }
+            if (PowerUpChoose == 2){      // Extra lifey
+               
+                FindObjectOfType<GameManager>().PowerUpType = 2;
+            }
+            if (PowerUpChoose == 3)     // scrooge mcduck
+            {
+                
+                FindObjectOfType<GameManager>().PowerUpType = 3;
+                
+                
+            }
+            if (PowerUpChoose == 4)     // custom powerup
+            {
+                
+                FindObjectOfType<GameManager>().PowerUpType = 4;
+                
+                
+            }
+```
+
+Then finally we need to change what the powerup does when we press it.
+
+In PLayerMovement.cs
+
+```
+private void PowerUp(InputAction.CallbackContext context)
+    {
+        // JPOWER = true;         //power up
+        if (Gamemanager.PowerUpType == 1)
+            {
+            kaboomeffect.Play();
+            KaboomRadius.enabled = true;
+            Gamemanager.PowerUpType = 0;
+            // 2 is not included since it is a health one and does not need to be pressed
+            }
+        if (Gamemanager.PowerUpType == 3)
+            {
+                
+            ImportantVariables.Money += 1;                // chooses how much money u get when using money power up 
+            Gamemanager.PowerUpType = 0;
+            }
+        if (Gamemanager.PowerUpType == 4){
+          // write logic here for the powerup, this could reference other scripts etc...
+          Gamemanager.PowerUpType = 0;
+       }
+        powerUpTypeUI = FindObjectOfType<PowerupTypeUI>();
+        powerUpTypeUI.UpdateUI();
+```
