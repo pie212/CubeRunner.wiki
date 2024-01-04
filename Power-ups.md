@@ -1,7 +1,7 @@
---> PowerUp.cs controls the powerup cube rotation, offset, and what power up is chosen via random range 1,3 --> to add a new power up we need to add 4 or 5 etc
---> PLayerMovement.cs    has the button to use the powerup PowerUp() function  --> controls a function in the update   passed through in the powerup function
+1. PowerUp.cs controls the powerup cube rotation, offset, and what power up is chosen via random range 1,3 --> to add a new power up we need to add 4 or 5 etc
+2. PLayerMovement.cs    has the button to use the powerup PowerUp() function  --> controls a function in the update   passed through in the powerup function
 this part of the script chooses what the numbers mean, 1,2,3 etc... 2 is not included since it is used on death 
---> in the power up canvas 
+3. in the power up canvas 
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/3a5d6cb5-7bad-4b49-8d56-9db10737e855)
 PowerupTypeUI.cs --> controls the image displayed of the powerup through update through being called from the PowerUp.cs script
 
