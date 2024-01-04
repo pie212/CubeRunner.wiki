@@ -17,7 +17,7 @@ in PLayerMovement.cs       --> updates the ui after using item
 to add a new image for a new powerup
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/34a40a11-b40d-4aaf-ba8d-381b588fdd49)
 add an image corresponding to the powerup number, so you will have to create a new variable
-
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine.UI;
@@ -66,6 +66,6 @@ public class PowerupTypeUI : MonoBehaviour
         
     }
 }
-
+```
 Finally then attach the sprite in the inspector
 
