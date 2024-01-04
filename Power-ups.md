@@ -1,3 +1,5 @@
+INFO
+
 1. PowerUp.cs controls the powerup cube rotation, offset, and what power up is chosen via random range 1,3 --> to add a new power up we need to add 4 or 5 etc
 2. PLayerMovement.cs    has the button to use the powerup PowerUp() function  --> controls a function in the update   passed through in the powerup function
 this part of the script chooses what the numbers mean, 1,2,3 etc... 2 is not included since it is used on death 
@@ -13,7 +15,7 @@ in PowerUp.cs    --> updates the ui when getting an item
 in PLayerMovement.cs       --> updates the ui after using item 
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/5b814b56-0d89-4a6a-a850-ebbfd4b78ca3)
 
-Tutorial on how to do it....
+HOW TO ADD A NEW POWERUP
 
 In this example we will be adding a 4th powerup
 
