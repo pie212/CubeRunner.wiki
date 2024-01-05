@@ -19,6 +19,7 @@ perfect
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/29cb092f-e23c-4df7-8a11-375a78ce0799)
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/2e166a70-bea1-4322-9c3a-136bbd639f2f)
 6. Change the connected Money button and the button to show the cost
+![image](https://github.com/pie212/CubeRunner/assets/56770035/60c656cc-a75c-4c56-a342-1fc37d77831b)
 ![image](https://github.com/pie212/CubeRunner/assets/56770035/076aeec2-7950-4653-867d-967b09f39446)
 Creating the animations
 1. Find the X where the camera resides.
