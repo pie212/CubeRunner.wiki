@@ -1,6 +1,7 @@
-The tutorial script allows you to show a tool-tip or blurb after a player dies in a certain area. Its as easy as 1-2-3-4
+The tutorial script allows you to show a tool-tip or blurb after a player dies in a certain area. Its as easy as 1-2-3-4-5
 
 . place a cube that fills the area where the player will die. 
 . Tick the "Istrigger" in the cube collider.
+. Remove Mesh Renderer
 . Add the "Tutorial" script
 . Use the GUI to add your items both controller and desktop configs
